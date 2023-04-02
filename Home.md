@@ -2,6 +2,8 @@
 
 This wiki contains supporting material to set up and run this project.
 
-[Configure GCP Cloud Environment](https://github.com/ozkary/data-engineering-mta-turnstile/wiki/Google-Cloud-Configuration-Notes)
+- [Install the Python dependencies](https://github.com/ozkary/data-engineering-mta-turnstile/wiki/Configure-Python-Dependencies)
+
+- [Configure GCP Cloud Environment](https://github.com/ozkary/data-engineering-mta-turnstile/wiki/Google-Cloud-Configuration-Notes)
 
 
