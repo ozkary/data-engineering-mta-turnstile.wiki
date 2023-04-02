@@ -1,4 +1,4 @@
-# Terraform Configuration
+# Install Terraform
 
 To install Terraform, open a bash terminal and run the commands below:
 
