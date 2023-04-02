@@ -27,6 +27,11 @@ $ python3 -m pip --version
 $ apt-get install python3-venv
 ```
 
+### Install Pandas
+```
+$ pip install pandas
+```
+
 ### Install Jupyter Notebook and run it
 ```
 $ pip install notebook
