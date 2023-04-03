@@ -10,7 +10,7 @@
  - Enter a name for the service account and an optional description
  - Then add the BigQuery Admin, Storage Admin, Storage Object Admin as roles for our service account and click the save button.
 
-![ozkary gcp roles]("https://github.com/ozkary/data-engineering-mta-turnstile/blob/main/images/mta-gcp-roles.png)
+![ozkary gcp roles](https://github.com/ozkary/data-engineering-mta-turnstile/blob/main/images/gcp-roles.png)
 
  - Enable IAM APIs by clicking the following links:
    - [IAM-API](https://console.cloud.google.com/apis/library/iam.googleapis.com)
