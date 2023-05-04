@@ -12,5 +12,7 @@ This wiki contains supporting material to set up and run this project.
 
 - [Configure Docker](https://github.com/ozkary/data-engineering-mta-turnstile/wiki/Configure-Docker)
 
+- [Configure dbt CLI](https://github.com/ozkary/data-engineering-mta-turnstile/wiki/Configure-dbt-CLI)
+
 
 
