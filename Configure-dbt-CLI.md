@@ -23,7 +23,7 @@ $ nano profiles.yml
 
 - Paste the profiles file content
 
-Note: Use your project information
+**Note: Use your project information from your dbt cloud project**
 
 ```
 Analytics:
@@ -41,4 +41,10 @@ Analytics:
       type: bigquery
   target: dev
 
+```
+
+## Validate the connection
+
+```
+$ dbt list --profile Analytics
 ```
