@@ -50,4 +50,4 @@ $ dbt list --profile Analytics
 ```
 The output should look as follows:
 
-![ozkary gcp roles](https://github.com/ozkary/data-engineering-mta-turnstile/blob/main/images/dbt-profile-validation.png)
+![ozkary dbt CLI validation](https://github.com/ozkary/data-engineering-mta-turnstile/blob/main/images/dbt-profile-validation.png)
