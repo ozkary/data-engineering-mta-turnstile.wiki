@@ -32,7 +32,7 @@ Analytics:
       dataset: mta_data
       job_execution_timeout_seconds: 300
       job_retries: 1
-      keyfile: {path-to your-gcp-service-file}
+      keyfile: /home/ozkary/.gcp/ozkary-de-101.json
       location: us-east1
       method: service-account
       priority: interactive
