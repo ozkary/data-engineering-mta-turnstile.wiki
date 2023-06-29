@@ -23,17 +23,17 @@
 - Click on the three verticals dots under the action section for the service name you just created
 - Then click Manage keys, Add key, Create new key. Select JSON option and click Create
 - Move the key file to a system folder
-```
+```bash
 $ mkdir -p $HOME/.gcp/ 
 $ mv ~/Downloads/{xxxxxx}.json ~/.gcp/{acc_credentials}.json
 ```
 - install the SDK and CLI Tools
   - <a href="https://cloud.google.com/sdk/docs/install-sdk" target="_new">Follow the instruction here</a>
 - Validate the installation and login to GCP with the following commands
-```
-echo 'export GOOGLE_APPLICATION_CREDENTIALS="~/.gcp/{acc_credentials}.json"' >> ~/.bashrc
-export GOOGLE_APPLICATION_CREDENTIALS="~/.gcp/{acc_credentials}.json"
-gcloud auth application-default login
+```bash
+$ echo 'export GOOGLE_APPLICATION_CREDENTIALS="~/.gcp/{acc_credentials}.json"' >> ~/.bashrc
+$ export GOOGLE_APPLICATION_CREDENTIALS="~/.gcp/{acc_credentials}.json"
+$ gcloud auth application-default login
 ```
 - Follow the login process
 
