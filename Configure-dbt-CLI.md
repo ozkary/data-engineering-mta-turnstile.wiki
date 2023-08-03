@@ -18,7 +18,7 @@ $ mkdir .dbt
 $ cd .dbt
 $ touch profiles.yml
 $ nano profiles.yml
-# past the profile content 
+
 ```
 
 - Paste the profiles file content
